@@ -1,29 +1,168 @@
-# Documentation of Robot Scope and Contributors for Introduction to Robotics Final Project
-![ADEPT - Tank Robot with Gel Blaster gun mounted on top with LIDAR and Thermal Camera on front](ADEPT_Cropped.jpg)
-## Robot Scope
-The Autonomous Detection and Engagement Platform Tank (ADEPT) navigates a space with LIDAR and Tank Tread Wheels.
-It fires a Gel Blaster at objects with high heat mass detected on the Thermal Camera.
+# \# ADEPT — Autonomous Detection and Engagement Platform
 
-## Component Folders
-Every component neccessary for the robot to operate in its full scope should have a folder for said part. 
-There is a markdown file for understanding the usage and operation of the component.
+# 
 
-## Archive Folder
-Old files made when everyone worked on component files individually before integration
+# !\[ADEPT Robot](media/ADEPT\_Cropped.jpg)
 
-## Physical Robot Components for replication
-- RPi 4
-- Keyestudio DIY Mini Tank V2 Robot IR sensor, Development Board, & Motor Shield
-- AMG8833 Thermal Camera
-- RPLIDAR A2M12 360° Laser Range Scanner
-- 2x BTS7960 motor drivers
-- Gel Blaster
-- 12V 5A Batterypack
-- Sunfounder Robot Hat
+# 
 
-## Contributors
-- Andres Armendariz (Wheel Motors & Electrical Manager)
-- Li Fitzgerald (Thermal Camera & Code Integrator)
-- Anthony Gendreau (Chassis)
-- August Ramberg (Firing Actuator, IR Remote, Code Integrator)
-- Gabriel Rodriguez (LIDAR & General Component Programmer)
+# \## Overview
+
+# 
+
+# The \*\*Autonomous Detection and Engagement Platform (ADEPT)\*\* is a modular autonomous robotics system combining sensor fusion, navigation, and actuator control.
+
+# 
+
+# It integrates thermal imaging, lidar-based navigation, IR input, and motor control into a single embedded system running on a Raspberry Pi and supporting microcontrollers.
+
+# 
+
+# \---
+
+# 
+
+# \## System Scope
+
+# 
+
+# ADEPT navigates using a tank-style drivetrain and environmental awareness sensors.
+
+# 
+
+# It is capable of:
+
+# \- Thermal detection of heat signatures (AMG8833)
+
+# \- LIDAR-based mapping and distance measurement
+
+# \- Autonomous tank movement control
+
+# \- Actuation response via firing subsystem
+
+# \- Manual override via IR remote input
+
+# 
+
+# \---
+
+# 
+
+# \## System Architecture
+
+# 
+
+# \### Sensor Layer
+
+# \- AMG8833 Thermal Camera
+
+# \- RPLIDAR A2M12
+
+# \- IR Remote Receiver
+
+# 
+
+# \### Processing Layer
+
+# \- Central logic in `main/`
+
+# \- Real-time sensor data processing
+
+# \- Decision-making and system coordination
+
+# 
+
+# \### Actuation Layer
+
+# \- Motor control system (tank drive)
+
+# \- Firing subsystem (mechanical actuation)
+
+# 
+
+# \### Hardware Interface Layer
+
+# \- Raspberry Pi GPIO control
+
+# \- Arduino motor interface (`robot\_arduino.cpp`)
+
+# 
+
+# \---
+
+# 
+
+# \## Project Structure
+
+# 
+
+# \- `amg8833/` → Thermal sensing module  
+
+# \- `motor\_lidar/` → Navigation + movement system  
+
+# \- `ir\_remote/` → IR control system  
+
+# \- `firing/` → Actuation system  
+
+# \- `main/` → System controller  
+
+# \- `archive/` → Legacy / experimental code  
+
+# 
+
+# \---
+
+# 
+
+# \## Hardware
+
+# 
+
+# \- Raspberry Pi 4  
+
+# \- Keyestudio Tank Chassis  
+
+# \- AMG8833 Thermal Camera  
+
+# \- RPLIDAR A2M12  
+
+# \- BTS7960 Motor Drivers  
+
+# \- IR Remote System  
+
+# \- Gel Blaster Actuator  
+
+# \- 12V Power System  
+
+# 
+
+# \---
+
+# 
+
+# \## Contributors
+
+# 
+
+# \- Andres Armendariz — Motor \& Electrical Systems  
+
+# \- Li Fitzgerald — Thermal Camera Integration  
+
+# \- Anthony Gendreau — Chassis Design  
+
+# \- Gabriel Rodriguez — LIDAR \& Navigation  
+
+# \- August Ramberg — Lead Systems Integration (main control architecture), IR system, firing subsystem, cross-module coordination  
+
+# 
+
+# \---
+
+# 
+
+# \## Notes
+
+# 
+
+# Developed as primary robotics project focusing on modular embedded system design, sensor fusion, and autonomous behavior.
+
